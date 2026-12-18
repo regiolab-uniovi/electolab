@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "territorios.html",
+    "href": "territorios.html",
+    "title": "Movilidad de voto 23J (2023) → 29N (2026)",
+    "section": "",
+    "text": "Seleccione España (opción por defecto) o cualquier Comunidad o Ciudad Autónoma para consultar sus probabilidades de transición estimadas (23J → 29N), el diagrama Sankey y los principales trasvases.\n\n  Territorio consultado:\n  \n  \n\n\n\n\nCenso CER 2026\n\n\n—\n\n\n—\n\n\n\n\nParticipación 29N (CER)\n\n\n—\n\n\nEscrutinio provisional\n\n\n\n\nPermanencia estimada\n\n\n—\n\n\nFidelidad + continuidad de coaliciones\n\n\n\n\nMayor trasvase entre opciones\n\n\n—\n\n\n—\n\n\n\n\nDiagrama SankeyProbabilidad de transiciónMayores trasvases"
+  },
+  {
+    "objectID": "territorios.html#españa-y-cada-comunidad-autónoma",
+    "href": "territorios.html#españa-y-cada-comunidad-autónoma",
+    "title": "Movilidad de voto 23J (2023) → 29N (2026)",
+    "section": "",
+    "text": "Seleccione España (opción por defecto) o cualquier Comunidad o Ciudad Autónoma para consultar sus probabilidades de transición estimadas (23J → 29N), el diagrama Sankey y los principales trasvases.\n\n  Territorio consultado:\n  \n  \n\n\n\n\nCenso CER 2026\n\n\n—\n\n\n—\n\n\n\n\nParticipación 29N (CER)\n\n\n—\n\n\nEscrutinio provisional\n\n\n\n\nPermanencia estimada\n\n\n—\n\n\nFidelidad + continuidad de coaliciones\n\n\n\n\nMayor trasvase entre opciones\n\n\n—\n\n\n—\n\n\n\n\nDiagrama SankeyProbabilidad de transiciónMayores trasvases"
+  },
+  {
+    "objectID": "territorios.html#comparativa-entre-comunidades-autónomas",
+    "href": "territorios.html#comparativa-entre-comunidades-autónomas",
+    "title": "Movilidad de voto 23J (2023) → 29N (2026)",
+    "section": "Comparativa entre Comunidades Autónomas",
+    "text": "Comparativa entre Comunidades Autónomas\nLas tres vistas siguientes comparan a la vez España y todas las comunidades y ciudades autónomas.\n\n¿Adónde fue el voto de 2023 en cada territorio?\nPorcentaje de los votantes de cada opción de 23J (2023) que se dirigió a cada destino en el 29N (2026), comparado entre España y las 19 comunidades y ciudades autónomas. Las celdas en blanco indican candidaturas que no se presentaron en ese territorio.\n\nPSOE (23J)PP (23J)VOX (23J)Sumar+Podemos (23J)Abstención (23J)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n¿De dónde procede el voto de 2026 en cada territorio?\nComposición por origen 23J (2023) de los votantes de cada candidatura (o abstención) en el 29N (2026). Cada fila suma 100%.\n\nPP (29N)PSOE (29N)VOX (29N)Frente Amplio (29N)Abstención (29N)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipales 5 trasvases en cada CCAA\nPorcentaje sobre el electorado de cada comunidad o ciudad autónoma (escala común entre tarjetas; excluye permanencia y continuidad entre coaliciones equivalentes como Sumar+Podemos → Frente Amplio / Ara Més-Front Ampli, CCa → CCa-Primero Canarias y UPN → UPN-PP)."
+  },
+  {
+    "objectID": "metodologia.html",
+    "href": "metodologia.html",
+    "title": "Metodología y fuentes",
+    "section": "",
+    "text": "Las matrices de transición electoral entre las elecciones generales del 23 de julio de 2023 (23J) y del 29 de noviembre de 2026 (29N) se estiman para España y cada una de las 19 comunidades y ciudades autónomas. La incógnita es la matriz de probabilidades de transición \\(T\\), cuyo elemento \\(T_{ij}\\) es la probabilidad de que un elector que en 2023 eligió la opción \\(i\\) elija la opción \\(j\\) en 2026. Se busca la matriz más próxima, en el sentido de la divergencia de Kullback-Leibler, a la información a priori de encuesta y que al mismo tiempo sea compatible con los resultados oficiales:\n\\[\\min_{T} \\; \\sum_i w_i \\sum_j T_{ij} \\log \\frac{T_{ij}}{Q_{ij}} \\quad \\text{s.a.} \\quad \\sum_j T_{ij} = 1, \\;\\; \\sum_i r_i \\, T_{ij} = c_j\\]\ndonde:\n\n\\(Q\\) es la matriz a priori de probabilidades fila (recuerdo de voto 23J × intención de voto 29N), procedente del estudio preelectoral 3584 del CIS donde se explotan directamente los datos brutos sin ponderar.\n\\(r\\) y \\(c\\) son las proporciones reales de cada opción sobre el electorado en 23J y 29N (escrutinio CER, Ministerio del Interior), con la abstención y el voto blanco y nulo como categorías propias y el censo ajustado a su evolución (INE).\n\nEn los análisis de trasvases se consideran continuidad las equivalencias de coalición (Sumar+Podemos → Frente Amplio / Ara Més-Front Ampli, CCa → CCa-Primero Canarias y UPN → UPN-PP). En Ceuta y Melilla el patrón de ceros de \\(Q\\) impide cumplir las restricciones, por lo que cada fila de \\(Q\\) se mezcla con la distribución real de 2026 (\\(\\lambda = 0{,}05\\))."
+  },
+  {
+    "objectID": "metodologia.html#estimación-de-transferencias-de-voto",
+    "href": "metodologia.html#estimación-de-transferencias-de-voto",
+    "title": "Metodología y fuentes",
+    "section": "",
+    "text": "Las matrices de transición electoral entre las elecciones generales del 23 de julio de 2023 (23J) y del 29 de noviembre de 2026 (29N) se estiman para España y cada una de las 19 comunidades y ciudades autónomas. La incógnita es la matriz de probabilidades de transición \\(T\\), cuyo elemento \\(T_{ij}\\) es la probabilidad de que un elector que en 2023 eligió la opción \\(i\\) elija la opción \\(j\\) en 2026. Se busca la matriz más próxima, en el sentido de la divergencia de Kullback-Leibler, a la información a priori de encuesta y que al mismo tiempo sea compatible con los resultados oficiales:\n\\[\\min_{T} \\; \\sum_i w_i \\sum_j T_{ij} \\log \\frac{T_{ij}}{Q_{ij}} \\quad \\text{s.a.} \\quad \\sum_j T_{ij} = 1, \\;\\; \\sum_i r_i \\, T_{ij} = c_j\\]\ndonde:\n\n\\(Q\\) es la matriz a priori de probabilidades fila (recuerdo de voto 23J × intención de voto 29N), procedente del estudio preelectoral 3584 del CIS donde se explotan directamente los datos brutos sin ponderar.\n\\(r\\) y \\(c\\) son las proporciones reales de cada opción sobre el electorado en 23J y 29N (escrutinio CER, Ministerio del Interior), con la abstención y el voto blanco y nulo como categorías propias y el censo ajustado a su evolución (INE).\n\nEn los análisis de trasvases se consideran continuidad las equivalencias de coalición (Sumar+Podemos → Frente Amplio / Ara Més-Front Ampli, CCa → CCa-Primero Canarias y UPN → UPN-PP). En Ceuta y Melilla el patrón de ceros de \\(Q\\) impide cumplir las restricciones, por lo que cada fila de \\(Q\\) se mezcla con la distribución real de 2026 (\\(\\lambda = 0{,}05\\))."
+  },
+  {
+    "objectID": "metodologia.html#perfiles",
+    "href": "metodologia.html#perfiles",
+    "title": "Metodología y fuentes",
+    "section": "Perfiles de votantes: imputación individual del voto",
+    "text": "Perfiles de votantes: imputación individual del voto\nLos perfiles de la sección Perfiles de votantes se obtienen en tres pasos a partir de los microdatos del estudio 3584 del CIS (44.893 entrevistas, sin Ceuta y Melilla).\n1. Corrección de la composición de la muestra. La muestra del CIS sobrerrepresenta a quienes votaron al PSOE en 2023: entre quienes recuerdan su voto, el 41,5 % dice haber votado al PSOE y el 23,4 % al PP, frente al 31,4 % y el 32,7 % reales. Los pesos del CIS (PESO) se recalibran dentro de cada comunidad por mínima entropía cruzada (raking) para que el recuerdo de voto del 23J coincida con los resultados reales, manteniendo la distribución por tamaño de municipio, sexo, edad y estudios.\n2. Imputación del voto de cada entrevistado por entropía cruzada generalizada (GCE). El voto de cada persona se descompone en una probabilidad y un error, \\(y_{ij} = p_{ij} + u_{ij}\\), y se estiman las probabilidades más próximas a la información de la propia encuesta (intención de voto, probabilidad de votar y simpatía por cada partido) que reproducen los resultados oficiales del 29N en cada celda \\(h\\) (comunidad × tamaño de municipio y, por separado, los municipios grandes que identifica el CIS):\n\\[\\min_{p,\\,z} \\; \\sum_h \\Big[ \\sum_{i \\in h} \\omega_i \\sum_j p_{ij} \\log \\frac{p_{ij}}{q_{ij}} + \\sum_j \\sum_l z_{hjl} \\log \\frac{z_{hjl}}{z^0_l} \\Big] \\quad \\text{s.a.} \\quad \\sum_{i \\in h} \\omega_i \\, (p_{ij} + u_{hj}) = s_{hj}\\]\ndonde \\(q_{ij}\\) es la distribución a priori de cada entrevistado, \\(\\omega_i\\) su peso, \\(s_{hj}\\) el porcentaje real de la opción \\(j\\) en la celda \\(h\\) y \\(u_{hj}\\) un error acotado por el error de muestreo (regla de las tres sigmas). Así, los votos imputados suman exactamente los resultados reales (Golan, Judge y Miller, 1996; Fernández-Vázquez et al., 2020).\n3. Perfiles. Cada entrevistado cuenta en el electorado de cada partido según su probabilidad imputada. Con esos pesos se calcula el reparto por edad, estudios, renta del hogar y sexo. Los perfiles característicos proceden de modelos de clases latentes (Lazarsfeld y Henry, 1968) con tres clases: cada votante se asigna al perfil más probable cuando su probabilidad es al menos del 70 % (Nagin, 2005), y el resto forma el perfil mixto. Solo se muestran donde la encuesta tiene casos suficientes (tamaño muestral efectivo de al menos 500). La renta media se calcula con el punto medio de los tramos de ingresos del CIS.\nLos perfiles medios de los grandes partidos cambian poco respecto a la encuesta sin ajustar; lo que sí cambia es cuánto pesa cada partido dentro de cada grupo social y, sobre todo, la información sobre quienes no votan, sobre los que la encuesta casi no informa: solo el 2 % de quienes declaran intención de voto dice que no votará, frente a una abstención real del 20,5 %."
+  },
+  {
+    "objectID": "metodologia.html#referencias-académicas",
+    "href": "metodologia.html#referencias-académicas",
+    "title": "Metodología y fuentes",
+    "section": "Referencias académicas",
+    "text": "Referencias académicas\n\nFernández-Vázquez, E., Díaz Dapena, A., Rubiera-Morollón, F., & Viñuela, A. (2020). Spatial disaggregation of social indicators: an info-metrics approach. Social Indicators Research, 152(2), 809–821.https://doi.org/10.1007/s11205-020-02455-z\nGolan, A. (2017), Foundations of Info-Metrics: Modeling, Inference, and Imperfect Information (New York, Oxford Academic), https://doi.org/10.1093/oso/9780199349524.001.0001\nJudge, G. G., Miller, D. J. y Cho, W. K. T. (2004). An information theoretic approach to ecological estimation and inference. En G. King, O. Rosen y M. A. Tanner (eds.), Ecological Inference: New Methodological Strategies (pp. 162–187). Cambridge: Cambridge University Press. https://doi.org/10.1017/CBO9780511510595.009\nLazarsfeld, P. F., & Henry, N. W. (1968). Latent Structure Analysis. Houghton Mifflin.\nNagin, D. S. (2005). Group-Based Modeling of Development. Harvard University Press."
+  },
+  {
+    "objectID": "datos.html",
+    "href": "datos.html",
+    "title": "Datos, escrutinio y censo",
+    "section": "",
+    "text": "Tablas interactivas de consulta y descarga (Copiar / CSV / Excel) con los totales de participación del 29N, la evolución del censo CER (2023–2026) y los votos por candidatura y CCAA."
+  },
+  {
+    "objectID": "datos.html#participación-y-escrutinio-29n-por-ccaa",
+    "href": "datos.html#participación-y-escrutinio-29n-por-ccaa",
+    "title": "Datos, escrutinio y censo",
+    "section": "Participación y escrutinio 29N por CCAA",
+    "text": "Participación y escrutinio 29N por CCAA"
+  },
+  {
+    "objectID": "datos.html#evolución-del-censo-cer-23j-2023-29n-2026",
+    "href": "datos.html#evolución-del-censo-cer-23j-2023-29n-2026",
+    "title": "Datos, escrutinio y censo",
+    "section": "Evolución del censo CER: 23J (2023) → 29N (2026)",
+    "text": "Evolución del censo CER: 23J (2023) → 29N (2026)"
+  },
+  {
+    "objectID": "datos.html#resultados-por-candidatura-y-ccaa-29n",
+    "href": "datos.html#resultados-por-candidatura-y-ccaa-29n",
+    "title": "Datos, escrutinio y censo",
+    "section": "Resultados por candidatura y CCAA (29N)",
+    "text": "Resultados por candidatura y CCAA (29N)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Comportamiento electoral en España",
+    "section": "",
+    "text": "REGIOlab — Laboratorio de Análisis Económico Regional, Universidad de Oviedo\n\n\n\n\nComportamiento electoral en España\nPlataforma de consulta pública gratuita para explorar comportamientos electorales no directamente observables, incluyendo:\n\ntransferencias estimadas de voto entre las elecciones generales del 23 de julio de 2023 y del 29 de noviembre de 2026 (escrutinio CER), sujetas a los resultados oficiales de ambas convocatorias.\nperfiles de los votantes de cada partido y de quienes no votaron (edad, estudios, renta y sexo), a partir de la misma encuesta ajustada a los resultados reales del 29N.\n\n\nMovilidad de voto Perfiles de votantes Descargar datos y censo"
+  },
+  {
+    "objectID": "perfiles.html",
+    "href": "perfiles.html",
+    "title": "Perfiles de votantes",
+    "section": "",
+    "text": "¿Cómo son los votantes de cada partido y quienes no votaron? Edad, estudios, renta y sexo en España y en cada comunidad autónoma, a partir de la encuesta preelectoral del CIS (estudio 3584) ajustada para que coincida con los resultados reales del 29N por comunidad, tamaño de municipio y grandes ciudades. Ver Metodología.\n\n  Territorio:\n  \n  \n  Comparar con \n\n\n\n\n\n  \n  Las barras muestran cómo se reparten estos votantes en cada grupo; la marca negra, cómo se reparte la referencia elegida. Si la barra supera la marca, ese grupo pesa más de lo habitual entre estos votantes.\n  \n  \n\n\n\n  \n  \n\n\n\n  \n    \n    Ver por \n  \n  Porcentaje de votantes en cada grupo. Los tonos cálidos indican que el grupo pesa más entre estos votantes que en el conjunto de la población de la comunidad; los fríos, que pesa menos. Pulse una fila para ver esa comunidad.\n  \n  \n\n\nEstimaciones con margen de error, mayor en las comunidades pequeñas y en los partidos con menos votos. Datos generados el ."
+  }
+]

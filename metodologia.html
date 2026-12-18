@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Metodología y fuentes – Electolab 29N</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./assets/regiolab-icon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-221fb94c3ec07aa7e68c2d5abc4fc18e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/regiolab-icon.png" alt="" class="navbar-logo light-content">
+    <img src="./assets/regiolab-icon.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Electolab 29N</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./territorios.html"> 
+<span class="menu-text">Movilidad de voto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./perfiles.html"> 
+<span class="menu-text">Perfiles de votantes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./datos.html"> 
+<span class="menu-text">Datos y censo</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./metodologia.html" aria-current="page"> 
+<span class="menu-text">Metodología</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#estimación-de-transferencias-de-voto" id="toc-estimación-de-transferencias-de-voto" class="nav-link active" data-scroll-target="#estimación-de-transferencias-de-voto">Estimación de transferencias de voto</a></li>
+  <li><a href="#perfiles" id="toc-perfiles" class="nav-link" data-scroll-target="#perfiles">Perfiles de votantes: imputación individual del voto</a></li>
+  <li><a href="#referencias-académicas" id="toc-referencias-académicas" class="nav-link" data-scroll-target="#referencias-académicas">Referencias académicas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Metodología y fuentes</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="estimación-de-transferencias-de-voto" class="level2">
+<h2 class="anchored" data-anchor-id="estimación-de-transferencias-de-voto">Estimación de transferencias de voto</h2>
+<p>Las matrices de transición electoral entre las elecciones generales del <strong>23 de julio de 2023 (23J)</strong> y del <strong>29 de noviembre de 2026 (29N)</strong> se estiman para España y cada una de las 19 comunidades y ciudades autónomas. La incógnita es la matriz de <strong>probabilidades de transición</strong> <span class="math inline">\(T\)</span>, cuyo elemento <span class="math inline">\(T_{ij}\)</span> es la probabilidad de que un elector que en 2023 eligió la opción <span class="math inline">\(i\)</span> elija la opción <span class="math inline">\(j\)</span> en 2026. Se busca la matriz más próxima, en el sentido de la divergencia de Kullback-Leibler, a la información <em>a priori</em> de encuesta y que al mismo tiempo sea compatible con los resultados oficiales:</p>
+<p><span class="math display">\[\min_{T} \; \sum_i w_i \sum_j T_{ij} \log \frac{T_{ij}}{Q_{ij}} \quad \text{s.a.} \quad \sum_j T_{ij} = 1, \;\; \sum_i r_i \, T_{ij} = c_j\]</span></p>
+<p>donde:</p>
+<ul>
+<li><span class="math inline">\(Q\)</span> es la matriz <em>a priori</em> de probabilidades fila (recuerdo de voto 23J × intención de voto 29N), procedente del <strong>estudio preelectoral 3584 del CIS</strong> donde se explotan directamente los datos brutos sin ponderar.</li>
+<li><span class="math inline">\(r\)</span> y <span class="math inline">\(c\)</span> son las proporciones reales de cada opción sobre el electorado en 23J y 29N (escrutinio CER, <strong>Ministerio del Interior</strong>), con la abstención y el voto blanco y nulo como categorías propias y el censo ajustado a su evolución (<strong>INE</strong>).</li>
+</ul>
+<p>En los análisis de trasvases se consideran continuidad las equivalencias de coalición (<em>Sumar+Podemos → Frente Amplio / Ara Més-Front Ampli</em>, <em>CCa → CCa-Primero Canarias</em> y <em>UPN → UPN-PP</em>). En Ceuta y Melilla el patrón de ceros de <span class="math inline">\(Q\)</span> impide cumplir las restricciones, por lo que cada fila de <span class="math inline">\(Q\)</span> se mezcla con la distribución real de 2026 (<span class="math inline">\(\lambda = 0{,}05\)</span>).</p>
+</section>
+<section id="perfiles" class="level2">
+<h2 class="anchored" data-anchor-id="perfiles">Perfiles de votantes: imputación individual del voto</h2>
+<p>Los perfiles de la sección <a href="./perfiles.html">Perfiles de votantes</a> se obtienen en tres pasos a partir de los microdatos del <strong>estudio 3584 del CIS</strong> (44.893 entrevistas, sin Ceuta y Melilla).</p>
+<p><strong>1. Corrección de la composición de la muestra.</strong> La muestra del CIS sobrerrepresenta a quienes votaron al PSOE en 2023: entre quienes recuerdan su voto, el 41,5 % dice haber votado al PSOE y el 23,4 % al PP, frente al 31,4 % y el 32,7 % reales. Los pesos del CIS (<code>PESO</code>) se recalibran dentro de cada comunidad por mínima entropía cruzada (<em>raking</em>) para que el recuerdo de voto del 23J coincida con los resultados reales, manteniendo la distribución por tamaño de municipio, sexo, edad y estudios.</p>
+<p><strong>2. Imputación del voto de cada entrevistado por entropía cruzada generalizada (GCE).</strong> El voto de cada persona se descompone en una probabilidad y un error, <span class="math inline">\(y_{ij} = p_{ij} + u_{ij}\)</span>, y se estiman las probabilidades más próximas a la información de la propia encuesta (intención de voto, probabilidad de votar y simpatía por cada partido) que reproducen los resultados oficiales del 29N en cada celda <span class="math inline">\(h\)</span> (comunidad × tamaño de municipio y, por separado, los municipios grandes que identifica el CIS):</p>
+<p><span class="math display">\[\min_{p,\,z} \; \sum_h \Big[ \sum_{i \in h} \omega_i \sum_j p_{ij} \log \frac{p_{ij}}{q_{ij}} + \sum_j \sum_l z_{hjl} \log \frac{z_{hjl}}{z^0_l} \Big] \quad \text{s.a.} \quad \sum_{i \in h} \omega_i \, (p_{ij} + u_{hj}) = s_{hj}\]</span></p>
+<p>donde <span class="math inline">\(q_{ij}\)</span> es la distribución <em>a priori</em> de cada entrevistado, <span class="math inline">\(\omega_i\)</span> su peso, <span class="math inline">\(s_{hj}\)</span> el porcentaje real de la opción <span class="math inline">\(j\)</span> en la celda <span class="math inline">\(h\)</span> y <span class="math inline">\(u_{hj}\)</span> un error acotado por el error de muestreo (regla de las tres sigmas). Así, los votos imputados suman exactamente los resultados reales (Golan, Judge y Miller, 1996; Fernández-Vázquez et al., 2020).</p>
+<p><strong>3. Perfiles.</strong> Cada entrevistado cuenta en el electorado de cada partido según su probabilidad imputada. Con esos pesos se calcula el reparto por edad, estudios, renta del hogar y sexo. Los <strong>perfiles característicos</strong> proceden de modelos de clases latentes (Lazarsfeld y Henry, 1968) con tres clases: cada votante se asigna al perfil más probable cuando su probabilidad es al menos del 70 % (Nagin, 2005), y el resto forma el <strong>perfil mixto</strong>. Solo se muestran donde la encuesta tiene casos suficientes (tamaño muestral efectivo de al menos 500). La renta media se calcula con el punto medio de los tramos de ingresos del CIS.</p>
+<p>Los perfiles medios de los grandes partidos cambian poco respecto a la encuesta sin ajustar; lo que sí cambia es <strong>cuánto pesa cada partido dentro de cada grupo social</strong> y, sobre todo, la información sobre <strong>quienes no votan</strong>, sobre los que la encuesta casi no informa: solo el 2 % de quienes declaran intención de voto dice que no votará, frente a una abstención real del 20,5 %.</p>
+</section>
+<section id="referencias-académicas" class="level2">
+<h2 class="anchored" data-anchor-id="referencias-académicas">Referencias académicas</h2>
+<ul>
+<li>Fernández-Vázquez, E., Díaz Dapena, A., Rubiera-Morollón, F., &amp; Viñuela, A. (2020). Spatial disaggregation of social indicators: an info-metrics approach. <em>Social Indicators Research</em>, 152(2), 809–821.<a href="https://doi.org/10.1007/s11205-020-02455-z" class="uri">https://doi.org/10.1007/s11205-020-02455-z</a></li>
+<li>Golan, A. (2017), Foundations of Info-Metrics: Modeling, Inference, and Imperfect Information (New York, Oxford Academic), <a href="https://doi.org/10.1093/oso/9780199349524.001.0001" class="uri">https://doi.org/10.1093/oso/9780199349524.001.0001</a></li>
+<li>Judge, G. G., Miller, D. J. y Cho, W. K. T. (2004). An information theoretic approach to ecological estimation and inference. En G. King, O. Rosen y M. A. Tanner (eds.), <em>Ecological Inference: New Methodological Strategies</em> (pp.&nbsp;162–187). Cambridge: Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511510595.009" class="uri">https://doi.org/10.1017/CBO9780511510595.009</a></li>
+<li>Lazarsfeld, P. F., &amp; Henry, N. W. (1968). <em>Latent Structure Analysis</em>. Houghton Mifflin.</li>
+<li>Nagin, D. S. (2005). <em>Group-Based Modeling of Development</em>. Harvard University Press.</li>
+</ul>
+<hr>
+<!--
+## Cómo actualizar esta web desde RStudio
+
+- **Si solo ha modificado texto** (por ejemplo, esta página de Metodología): abra el archivo `.qmd` en RStudio y pulse **Render**.
+- **Si ha actualizado los datos CSV** de `resultados_29N/`: abra [actualizar_web.R](actualizar_web.R) en RStudio y pulse **Source**. El mismo script regenera los datos de movilidad (`assets/datos_web.js`) y los de perfiles (`assets/datos_perfiles.js`) y compila toda la web.
+- **Si ha vuelto a estimar la imputación GCE** (`resultados_29N/gce_imputacion_voto.R`, que deja sus resultados en `resultados_29N/gce/`): basta con volver a ejecutar `actualizar_web.R`. Los parámetros de los perfiles (número de clases, umbral de asignación, tamaño mínimo) están en `perfiles_param`, al principio de `R/perfiles_helpers.R`.
+- **Si quiere cambiar textos o el aspecto de la sección de perfiles**: los textos están en `perfiles.qmd`, los gráficos en `assets/perfiles.js` y los colores y estilos en `styles.css`.
+- **Para cambiar la especificación** (fuente de $Q$: `CIS_bruta`, `CIS_ponderada` o `40dB`; pesos: `ninguno` u `origen`), modifique `fuente_Q` y `pesos_kl` al principio de `actualizar_web.R` y vuelva a ejecutarlo. Si cambia la fuente de $Q$, revise también el texto de esta página y el pie de página de `_quarto.yml`.
+-->
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>REGIOlab · Laboratorio de Análisis Económico Regional (Universidad de Oviedo) · Consulta pública gratuita</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Fuentes: Ministerio del Interior, CIS (estudio 3584) e INE</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
